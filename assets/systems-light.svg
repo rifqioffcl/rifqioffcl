@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="336" viewBox="0 0 920 336" role="img" aria-label="Selected MikroTik network engineering and software systems by Muhammad Rifqi Maulana">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="336" viewBox="0 0 920 336" role="img" aria-label="Core MikroTik network engineering domains of Muhammad Rifqi Maulana">
   <defs>
     <linearGradient id="sys-bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" />
@@ -13,7 +13,7 @@
   <!-- CARD 01 -->
   <g transform="translate(0.5, 0.5)">
     <rect width="452" height="160" rx="12" fill="url(#sys-bg-light-accent)" stroke="#D0D7DE" stroke-width="1" />
-    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01  //  MIKROTIK ENGINEERING</text>
+    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01  //  ROUTING &amp; REDUNDANCY</text>
     <rect x="402" y="16" width="28" height="28" rx="7" fill="#E6F4F4" stroke="#B2DBDB" stroke-width="1" />
     <g transform="translate(408, 22)" fill="none" stroke="#0B6E6E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="8" cy="8" r="2.2" />
@@ -26,35 +26,33 @@
       <line x1="3.7" y1="11.9" x2="6.3" y2="9.5" />
       <line x1="12.3" y1="11.9" x2="9.7" y2="9.5" />
     </g>
-    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">ISP Routing, QoS &amp; Traffic Control</text>
-    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Production RouterOS topologies: recursive failover, PCC load</text>
-    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">balancing, firewall mangle, Queue Tree QoS, and WireGuard VPN.</text>
+    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Multi-WAN, BGP &amp; Load Balancing</text>
+    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Resilient ISP uplink topologies engineered for continuous uptime:</text>
+    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">dynamic routing, recursive failover, PCC, and clean path control.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#DCE5EA" stroke-width="1" />
-    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS v6/v7  ·  PCC / Failover  ·  Mangle &amp; QoS  ·  WireGuard</text>
+    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS v6/v7  ·  BGP &amp; OSPF  ·  PCC / ECMP  ·  Failover</text>
   </g>
 
   <!-- CARD 02 -->
   <g transform="translate(467.5, 0.5)">
     <rect width="452" height="160" rx="12" fill="url(#sys-bg-light)" stroke="#D0D7DE" stroke-width="1" />
-    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02  //  BILLING &amp; AUTOMATION</text>
+    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02  //  TRAFFIC ENGINEERING</text>
     <rect x="402" y="16" width="28" height="28" rx="7" fill="#E6F4F4" stroke="#B2DBDB" stroke-width="1" />
     <g transform="translate(408, 22)" fill="none" stroke="#0B6E6E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="1" y="2" width="14" height="5" rx="1.2" />
-      <rect x="1" y="9" width="14" height="5" rx="1.2" />
-      <circle cx="4" cy="4.5" r="0.7" fill="#0B6E6E" stroke="none" />
-      <circle cx="4" cy="11.5" r="0.7" fill="#0B6E6E" stroke="none" />
+      <polyline points="1 11 4.5 7 7.5 10 11 4.5 15 8" />
+      <line x1="1" y1="14" x2="15" y2="14" />
     </g>
-    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Hotspot &amp; PPPoE Billing Platform</text>
-    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Multi-tenant MikroTik engine with direct TCP/TLS RouterOS API,</text>
-    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">voucher batches, PPPoE isolir flows, and tenant lifecycle control.</text>
+    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Firewall Mangle &amp; Bandwidth QoS</text>
+    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Granular packet classification, Queue Tree hierarchies, and PCQ</text>
+    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">shaping to keep latency low and bandwidth fair under peak load.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#DCE5EA" stroke-width="1" />
-    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Next.js 16  ·  PostgreSQL  ·  Drizzle ORM  ·  RouterOS API</text>
+    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Firewall Mangle  ·  Queue Tree  ·  PCQ  ·  Address-Lists</text>
   </g>
 
   <!-- CARD 03 -->
   <g transform="translate(0.5, 175.5)">
     <rect width="452" height="160" rx="12" fill="url(#sys-bg-light)" stroke="#D0D7DE" stroke-width="1" />
-    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03  //  CAPTIVE PORTALS</text>
+    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03  //  SUBSCRIBER ACCESS</text>
     <rect x="402" y="16" width="28" height="28" rx="7" fill="#E6F4F4" stroke="#B2DBDB" stroke-width="1" />
     <g transform="translate(408, 22)" fill="none" stroke="#0B6E6E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M 2.5 7.5 a 8 8 0 0 1 11 0" />
@@ -62,28 +60,26 @@
       <circle cx="8" cy="12.8" r="0.9" fill="#0B6E6E" stroke="none" />
       <path d="M 0.5 5 a 11 11 0 0 1 15 0" />
     </g>
-    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Offline-First Hotspot Portal Suite</text>
-    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Hardened RouterOS v6/v7 login portals with zero-CDN execution,</text>
-    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">CHAP login, sub-2 MB flash budgets, and per-app add-on profiles.</text>
+    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">PPPoE, Hotspot &amp; Segmentation</text>
+    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Scalable subscriber distribution built with PPPoE concentrators,</text>
+    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Hotspot gateways, VLAN isolation, RADIUS auth, and isolir flows.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#DCE5EA" stroke-width="1" />
-    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS Hotspot  ·  CHAP Auth  ·  ES5 Core  ·  Offline-First</text>
+    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">PPPoE  ·  Hotspot &amp; CHAP  ·  RADIUS  ·  VLAN / Bridge</text>
   </g>
 
   <!-- CARD 04 -->
   <g transform="translate(467.5, 175.5)">
     <rect width="452" height="160" rx="12" fill="url(#sys-bg-light-accent)" stroke="#D0D7DE" stroke-width="1" />
-    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04  //  TOOLING &amp; DELIVERY</text>
+    <text x="22" y="30" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04  //  SECURITY &amp; AUTOMATION</text>
     <rect x="402" y="16" width="28" height="28" rx="7" fill="#E6F4F4" stroke="#B2DBDB" stroke-width="1" />
     <g transform="translate(408, 22)" fill="none" stroke="#0B6E6E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="1.5" y="2" width="13" height="12" rx="2" />
-      <line x1="1.5" y1="6" x2="14.5" y2="6" />
-      <polyline points="5.5 9.2 4 10.7 5.5 12.2" />
-      <polyline points="10.5 9.2 12 10.7 10.5 12.2" />
+      <path d="M 8 1.5 L 13.5 3.8 V 8 c 0 3.5 -2.4 5.7 -5.5 6.8 C 4.9 13.7 2.5 11.5 2.5 8 V 3.8 Z" />
+      <polyline points="5.5 8 7.2 9.7 10.6 6.3" />
     </g>
-    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Network Tooling &amp; Self-Hosted Ops</text>
-    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Cross-browser MV3 RouterOS utilities, config generators, and</text>
-    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">containerized VPS + Coolify deployments with CI verification.</text>
+    <text x="22" y="57" fill="#111827" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Hardening, VPN &amp; API Tooling</text>
+    <text x="22" y="80" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">RouterOS hardening, WireGuard site-to-site backbones, Linux</text>
+    <text x="22" y="98" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">servers, and custom web/API tooling for daily ISP operations.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#DCE5EA" stroke-width="1" />
-    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">TypeScript  ·  WXT / MV3  ·  Docker &amp; Coolify  ·  GitHub Actions</text>
+    <text x="22" y="139" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">WireGuard / IPSec  ·  RouterOS API  ·  Linux  ·  TypeScript / Python</text>
   </g>
 </svg>

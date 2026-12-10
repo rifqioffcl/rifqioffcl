@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214" role="img" aria-label="Core MikroTik networking and software engineering stack of Muhammad Rifqi Maulana">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214" role="img" aria-label="Technical capabilities of Muhammad Rifqi Maulana across routing, QoS, security, and automation">
   <defs>
     <linearGradient id="stk-bg-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0E131A" />
@@ -15,53 +15,53 @@
 
   <!-- COL 01 -->
   <g transform="translate(26, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · MIKROTIK &amp; NET</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · ROUTING &amp; CORE</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
-      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">RouterOS v6 &amp; v7</text>
-      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">BGP / OSPF / PCC</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Firewall &amp; Mangle</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Queue Tree &amp; QoS</text>
-      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Hotspot / PPPoE / WG</text>
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">MikroTik RouterOS</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">BGP &amp; OSPF</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">PCC &amp; Failover</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">VLAN &amp; Bridging</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">IPv4 / Subnetting</text>
     </g>
   </g>
 
   <!-- COL 02 -->
   <g transform="translate(256, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 · APPLICATION</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 · QOS &amp; ACCESS</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
-      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">TypeScript / JS</text>
-      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Next.js &amp; React</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Node.js &amp; REST API</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Tailwind CSS</text>
-      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Python &amp; Kotlin</text>
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Firewall &amp; Mangle</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Queue Tree &amp; PCQ</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">PPPoE &amp; Hotspot</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">RADIUS / CHAP</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Traffic Shaping</text>
     </g>
   </g>
 
   <!-- COL 03 -->
   <g transform="translate(486, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · DATA &amp; TOOLING</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · SECURITY &amp; VPN</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
-      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">PostgreSQL</text>
-      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Drizzle ORM</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">RouterOS API / TLS</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">WXT (Manifest V3)</text>
-      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">SQL Migrations</text>
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Router Hardening</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">WireGuard &amp; IPSec</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">L2TP / EoIP / GRE</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">NAT &amp; Filter Policy</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Remote Isolation</text>
     </g>
   </g>
 
   <!-- COL 04 -->
   <g transform="translate(716, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · INFRASTRUCTURE</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · OPS &amp; AUTOMATION</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
-      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Linux &amp; Networking</text>
-      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Docker Standalone</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Coolify Self-Host</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">GitHub Actions CI</text>
-      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Security Hardening</text>
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">RouterOS Scripting</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">RouterOS API / TLS</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Linux &amp; Docker</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">TypeScript &amp; Node</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Python &amp; PostgreSQL</text>
     </g>
   </g>
 </svg>

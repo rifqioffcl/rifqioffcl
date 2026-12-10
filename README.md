@@ -1,57 +1,57 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Muhammad Rifqi Maulana | MikroTik Network Engineer & Systems Architect" src="./assets/header-dark.svg" width="100%" />
+  <img alt="Muhammad Rifqi Maulana | MikroTik Network Engineer & Founder" src="./assets/header-dark.svg" width="100%" />
 </picture>
 
 <br />
 
 ### Profile
 
-I am **Muhammad Rifqi Maulana**, a **MikroTik Network Engineer** and Founder at **PT Arteri Network Indonesia** (`ArteriNet`). I design production ISP network topologies and build the software platforms that operate them.
+I am **Muhammad Rifqi Maulana**, a **MikroTik Network Engineer** and Founder at **PT Arteri Network Indonesia**. My focus is designing stable ISP network architectures, tuning real-world packet performance, and building automation that keeps router operations predictable at scale.
 
-By combining packet-level RouterOS engineering (multi-WAN routing, PCC load balancing, firewall mangle, Queue Tree QoS, PPPoE, and Hotspot) with full-stack software development, I deliver end-to-end operational systems where network performance, security, and maintainability are engineered together.
+From multi-WAN routing, BGP/OSPF peering, and firewall mangle QoS to subscriber access (PPPoE & Hotspot), WireGuard backbones, and API-driven provisioning, I work across both network engineering and operational software so infrastructure stays clean, secure, and maintainable.
 
 ---
 
-### Architecture & Performance
+### Network Architecture & Performance
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-  <img alt="End-to-end ISP network architecture and performance engineering standards" src="./assets/architecture-dark.svg" width="100%" />
+  <img alt="ISP network architecture from uplink to subscriber access and performance discipline" src="./assets/architecture-dark.svg" width="100%" />
 </picture>
 
 ---
 
-### Engineering Scope
+### Core Engineering Domains
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
-  <img alt="Selected MikroTik network engineering and software systems by Muhammad Rifqi Maulana" src="./assets/systems-dark.svg" width="100%" />
+  <img alt="Core MikroTik network engineering domains of Muhammad Rifqi Maulana" src="./assets/systems-dark.svg" width="100%" />
 </picture>
 
 ---
 
-### Core Stack
+### Technical Capabilities
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Core MikroTik networking and software stack" src="./assets/stack-dark.svg" width="100%" />
+  <img alt="Technical capabilities across routing, QoS, security, and network automation" src="./assets/stack-dark.svg" width="100%" />
 </picture>
 
 ---
 
-### Engineering Standards
+### Engineering Principles
 
-| Standard | Discipline |
+| Principle | Focus |
 | :--- | :--- |
-| **Network Performance** | Keep latency and jitter predictable under peak subscriber load through clean mangle chains, fast-path awareness, and deterministic Queue Tree prioritization. |
-| **Field Resilience** | Engineer captive portals and router workflows for zero-CDN pre-login networks, tight router flash limits, and automatic failover recovery. |
-| **Boundary Security** | Enforce CHAP authentication, RouterOS API-TLS, encrypted credentials at rest, strict input validation, and fail-closed production checks. |
-| **Lean Architecture** | Prefer native RouterOS primitives, standard libraries, clear modular boundaries, and automated CI verification over unnecessary complexity. |
+| **Deterministic Performance** | Keep latency and jitter predictable under peak subscriber load through clean mangle chains, fast-path awareness, and structured Queue Tree / PCQ shaping. |
+| **Resilient Topologies** | Eliminate single points of failure with multi-WAN routing, recursive health checks, and clean failover paths that recover automatically. |
+| **Defense-in-Depth Security** | Harden router perimeters with strict input/forward filter policies, segmented management access, encrypted WireGuard tunnels, and minimal exposed services. |
+| **Operational Automation** | Replace fragile manual router changes with repeatable RouterOS scripts, API workflows, and structured audit visibility. |
 
 ---
 
