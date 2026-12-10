@@ -1,16 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="Muhammad Rifqi Maulana, MikroTik Network Engineer dan Founder di PT Arteri Network Indonesia">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-label="Muhammad Rifqi Maulana, Founder dan MikroTik Network Engineer di PT Arteri Network Indonesia">
   <style>
-    .flow-a { stroke-dasharray: 11 89; animation: flowFwd 6.5s linear infinite; }
-    .flow-b { stroke-dasharray: 9 91; animation: flowRev 8.8s linear infinite; }
-    .flow-c { stroke-dasharray: 10 90; animation: flowFwd 7.6s linear infinite; animation-delay: -2.4s; }
-    .trace-a { stroke-dasharray: 14 86; animation: flowFwd 6.8s linear infinite; }
-    .trace-b { stroke-dasharray: 12 88; animation: flowRev 8.2s linear infinite; animation-delay: -3.1s; }
-    .status-ping { animation: livePing 2.8s cubic-bezier(0.2, 0.7, 0.2, 1) infinite; }
-    .wave-in { animation: waveBreath 2.8s ease-in-out infinite; }
-    .wave-out { animation: waveBreath 2.8s ease-in-out infinite; animation-delay: 0.45s; }
-    .node-p1 { animation: nodePulse 3.8s ease-in-out infinite; }
-    .node-p2 { animation: nodePulse 3.8s ease-in-out infinite; animation-delay: -1.2s; }
-    .node-p3 { animation: nodePulse 3.8s ease-in-out infinite; animation-delay: -2.4s; }
+    .ring-a { stroke-dasharray: 12 88; animation: flowFwd 7.2s linear infinite; }
+    .ring-b { stroke-dasharray: 10 90; animation: flowRev 5.8s linear infinite; }
+    .ring-c { stroke-dasharray: 14 86; animation: flowFwd 4.4s linear infinite; }
+    .link-tx { stroke-dasharray: 20 80; animation: flowFwd 2.8s linear infinite; }
+    .link-rx { stroke-dasharray: 20 80; animation: flowRev 3.2s linear infinite; animation-delay: -1.1s; }
+    .status-ping { animation: livePing 2.6s cubic-bezier(0.2, 0.7, 0.2, 1) infinite; }
+    .core-float { animation: coreHover 4.2s ease-in-out infinite; }
+    .halo-pulse { animation: haloBreath 3.2s ease-in-out infinite; }
+    .bar-1 { animation: eqPulse 1.6s ease-in-out infinite; }
+    .bar-2 { animation: eqPulse 1.6s ease-in-out infinite 0.25s; }
+    .bar-3 { animation: eqPulse 1.6s ease-in-out infinite 0.5s; }
+    .bar-4 { animation: eqPulse 1.6s ease-in-out infinite 0.75s; }
+    .bar-5 { animation: eqPulse 1.6s ease-in-out infinite 1.0s; }
 
     @keyframes flowFwd {
       from { stroke-dashoffset: 100; }
@@ -22,191 +24,195 @@
     }
     @keyframes livePing {
       0% { stroke-width: 0; stroke-opacity: 0.65; }
-      70% { stroke-width: 9; stroke-opacity: 0; }
+      72% { stroke-width: 9; stroke-opacity: 0; }
       100% { stroke-width: 9; stroke-opacity: 0; }
     }
-    @keyframes waveBreath {
-      0%, 100% { stroke-opacity: 0.2; }
-      50% { stroke-opacity: 0.82; }
+    @keyframes coreHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
     }
-    @keyframes nodePulse {
-      0%, 100% { opacity: 0.62; }
+    @keyframes haloBreath {
+      0%, 100% { stroke-opacity: 0.24; }
+      50% { stroke-opacity: 0.78; }
+    }
+    @keyframes eqPulse {
+      0%, 100% { opacity: 0.3; }
       50% { opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .flow-a, .flow-b, .flow-c, .trace-a, .trace-b, .status-ping, .wave-in, .wave-out, .node-p1, .node-p2, .node-p3 {
+      .ring-a, .ring-b, .ring-c, .link-tx, .link-rx, .status-ping, .core-float, .halo-pulse, .bar-1, .bar-2, .bar-3, .bar-4, .bar-5 {
         animation: none;
       }
     }
   </style>
 
   <defs>
-    <clipPath id="hdr-clip-light">
-      <rect x="0.5" y="0.5" width="959" height="339" rx="16" />
+    <clipPath id="iso-clip-light">
+      <rect x="0.5" y="0.5" width="959" height="349" rx="16" />
     </clipPath>
-    <linearGradient id="hdr-bg-light" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="iso-bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#F6FBFB" />
-      <stop offset="100%" stop-color="#E6F4F3" />
+      <stop offset="56%" stop-color="#F6FBFB" />
+      <stop offset="100%" stop-color="#E7F4F3" />
     </linearGradient>
-    <radialGradient id="orbit-glow-light" cx="766" cy="172" r="165" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B6E6E" stop-opacity="0.14" />
-      <stop offset="50%" stop-color="#0B6E6E" stop-opacity="0.04" />
+    <radialGradient id="iso-glow-light" cx="734" cy="202" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B6E6E" stop-opacity="0.12" />
+      <stop offset="52%" stop-color="#0B6E6E" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="orbit-stroke-light-a" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.42" />
-      <stop offset="50%" stop-color="#0B6E6E" stop-opacity="0.54" />
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.42" />
-    </linearGradient>
-    <linearGradient id="orbit-stroke-light-b" x1="1" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#059669" stop-opacity="0.38" />
-      <stop offset="50%" stop-color="#0B6E6E" stop-opacity="0.48" />
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.35" />
-    </linearGradient>
-    <pattern id="dots-light" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.4" fill="#0B6E6E" fill-opacity="0.2" />
+    <pattern id="iso-grid-light" width="48" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 0 12 L 24 0 L 48 12 L 24 24 Z" fill="none" stroke="#0B6E6E" stroke-opacity="0.1" stroke-width="0.85" />
     </pattern>
+    <radialGradient id="grid-fade-light" cx="734" cy="204" r="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask-light">
+      <rect x="490" y="38" width="470" height="312" fill="url(#grid-fade-light)" />
+    </mask>
+    <linearGradient id="cube-top-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#0B6E6E" />
+    </linearGradient>
+    <linearGradient id="cube-left-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F5A5A" />
+      <stop offset="100%" stop-color="#0B4344" />
+    </linearGradient>
+    <linearGradient id="cube-right-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B4344" />
+      <stop offset="100%" stop-color="#082F32" />
+    </linearGradient>
   </defs>
 
-  <g clip-path="url(#hdr-clip-light)">
-    <rect width="960" height="340" fill="url(#hdr-bg-light)" />
-    <rect width="960" height="340" fill="url(#orbit-glow-light)" />
+  <g clip-path="url(#iso-clip-light)">
+    <rect width="960" height="350" fill="url(#iso-bg-light)" />
+    <rect x="490" y="38" width="470" height="312" fill="url(#iso-grid-light)" mask="url(#grid-mask-light)" />
+    <rect width="960" height="350" fill="url(#iso-glow-light)" />
 
-    <!-- Subtle Dot-Matrix Accents -->
-    <rect x="382" y="14" width="132" height="48" fill="url(#dots-light)" opacity="0.55" />
-    <rect x="596" y="72" width="48" height="36" fill="url(#dots-light)" opacity="0.48" />
-    <rect x="786" y="294" width="60" height="24" fill="url(#dots-light)" opacity="0.5" />
+    <!-- Top Architectural Chrome Strip -->
+    <rect x="0" y="0" width="960" height="40" fill="#F1F7F7" fill-opacity="0.92" />
+    <line x1="0" y1="40" x2="960" y2="40" stroke="#D5E2E5" stroke-width="1" />
+    <circle class="status-ping" cx="44" cy="20" r="3.6" fill="none" stroke="#059669" />
+    <circle cx="44" cy="20" r="3.6" fill="#059669" />
+    <text x="58" y="24" fill="#0B5454" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">PT ARTERI NETWORK INDONESIA</text>
 
-    <!-- Delicate Corner Circuit Traces + Subtle Live Pulses -->
-    <g fill="none" stroke="#0B6E6E" stroke-opacity="0.16" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M 0 282 L 86 282 L 104 300 L 176 300" />
-      <path d="M 0 308 L 58 308 L 76 326 L 142 326" />
-      <path d="M 118 340 L 136 322 L 198 322" />
-      <circle cx="179" cy="300" r="2.5" />
-      <circle cx="145" cy="326" r="2.5" />
-      <circle cx="201" cy="322" r="2.5" />
-
-      <path d="M 960 36 L 866 36 L 848 54 L 780 54" />
-      <path d="M 960 58 L 902 58 L 884 76" />
-      <path d="M 888 0 L 888 22 L 866 44" />
-      <circle cx="777" cy="54" r="2.5" />
-      <circle cx="882" cy="78" r="2.5" />
+    <!-- Subtle Live Telemetry Bars in Top Strip -->
+    <g fill="#0B6E6E">
+      <rect class="bar-1" x="724" y="18" width="2.2" height="7" rx="1" />
+      <rect class="bar-2" x="729" y="14" width="2.2" height="11" rx="1" />
+      <rect class="bar-3" x="734" y="16" width="2.2" height="9" rx="1" />
+      <rect class="bar-4" x="739" y="12" width="2.2" height="13" rx="1" />
+      <rect class="bar-5" x="744" y="17" width="2.2" height="8" rx="1" />
     </g>
-    <g fill="none" stroke="#0B6E6E" stroke-opacity="0.48" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path class="trace-a" pathLength="100" d="M 0 282 L 86 282 L 104 300 L 176 300" />
-      <path class="trace-b" pathLength="100" d="M 960 36 L 866 36 L 848 54 L 780 54" />
-    </g>
+    <text x="920" y="24" text-anchor="end" fill="#526573" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1">INDONESIA  ·  @RIFQIOFFCL</text>
 
-    <!-- Orbital Constellation Graphic (Centered at 766, 172) -->
+    <!-- LEFT EDITORIAL BRAND COLUMN -->
+    <text x="44" y="88" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">FOUNDER  ·  MIKROTIK NETWORK ENGINEER</text>
+
+    <text x="44" y="136" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-0.9">Muhammad Rifqi Maulana</text>
+
+    <!-- Positioning Statement with Vertical Signal Accent Rail -->
+    <rect x="44" y="158" width="3" height="44" rx="1.5" fill="#0B6E6E" />
+    <text x="58" y="175" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Membangun infrastruktur jaringan ISP yang stabil, aman,</text>
+    <text x="58" y="196" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">dan terotomasi untuk operasional berskala luas.</text>
+
+    <!-- Editorial Divider + Numbered 3-Pillar Strip -->
+    <line x1="44" y1="234" x2="494" y2="234" stroke="#D5E2E5" stroke-width="1" />
+
+    <line x1="194" y1="252" x2="194" y2="296" stroke="#D5E2E5" stroke-width="1" />
+    <line x1="348" y1="252" x2="348" y2="296" stroke="#D5E2E5" stroke-width="1" />
+
+    <text x="44" y="266" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">01</text>
+    <text x="44" y="288" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">MikroTik RouterOS</text>
+
+    <text x="210" y="266" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">02</text>
+    <text x="210" y="288" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Arsitektur Jaringan</text>
+
+    <text x="364" y="266" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">03</text>
+    <text x="364" y="288" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Otomasi Operasional</text>
+
+    <!-- RIGHT ISOMETRIC 3D NETWORK FABRIC (Center 734, 202) -->
     <g>
-      <circle cx="766" cy="172" r="106" fill="none" stroke="#0B6E6E" stroke-opacity="0.22" stroke-width="1" />
-      <line x1="766" y1="54" x2="766" y2="70" stroke="#0B6E6E" stroke-opacity="0.32" stroke-width="1" />
-      <line x1="766" y1="274" x2="766" y2="290" stroke="#0B6E6E" stroke-opacity="0.32" stroke-width="1" />
-      <line x1="648" y1="172" x2="664" y2="172" stroke="#0B6E6E" stroke-opacity="0.32" stroke-width="1" />
-      <line x1="868" y1="172" x2="884" y2="172" stroke="#0B6E6E" stroke-opacity="0.32" stroke-width="1" />
+      <ellipse cx="734" cy="202" rx="168" ry="84" fill="none" stroke="#0B6E6E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 6" />
+      <ellipse cx="734" cy="202" rx="122" ry="61" fill="none" stroke="#0B6E6E" stroke-opacity="0.28" stroke-width="1.15" />
+      <ellipse cx="734" cy="202" rx="70" ry="35" fill="none" stroke="#0284C7" stroke-opacity="0.25" stroke-width="1" />
 
-      <circle cx="766" cy="172" r="64" fill="none" stroke="#0B6E6E" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 5" />
-
-      <!-- Base Orbital Tracks -->
-      <ellipse cx="766" cy="172" rx="98" ry="44" fill="none" stroke="url(#orbit-stroke-light-a)" stroke-width="1.25" opacity="0.72" />
-      <ellipse cx="766" cy="172" rx="98" ry="44" fill="none" stroke="url(#orbit-stroke-light-b)" stroke-width="1.25" opacity="0.68" transform="rotate(34 766 172)" />
-      <ellipse cx="766" cy="172" rx="98" ry="44" fill="none" stroke="url(#orbit-stroke-light-a)" stroke-width="1.25" opacity="0.68" transform="rotate(-34 766 172)" />
-
-      <!-- Live Bidirectional Traffic Flow Pulses -->
       <g fill="none" stroke-linecap="round">
-        <ellipse class="flow-a" pathLength="100" cx="766" cy="172" rx="98" ry="44" stroke="#0B6E6E" stroke-width="2.2" />
-        <ellipse class="flow-b" pathLength="100" cx="766" cy="172" rx="98" ry="44" stroke="#059669" stroke-width="2.1" transform="rotate(34 766 172)" />
-        <ellipse class="flow-c" pathLength="100" cx="766" cy="172" rx="98" ry="44" stroke="#0284C7" stroke-width="2.1" transform="rotate(-34 766 172)" />
+        <ellipse class="ring-a" pathLength="100" cx="734" cy="202" rx="168" ry="84" stroke="#0B6E6E" stroke-width="2" />
+        <ellipse class="ring-b" pathLength="100" cx="734" cy="202" rx="122" ry="61" stroke="#059669" stroke-width="2.2" />
+        <ellipse class="ring-c" pathLength="100" cx="734" cy="202" rx="70" ry="35" stroke="#0284C7" stroke-width="2" />
       </g>
 
-      <g>
-        <circle class="node-p1" cx="685" cy="118" r="4.2" fill="#0284C7" />
-        <circle class="node-p2" cx="847" cy="118" r="4.5" fill="#059669" />
-        <circle class="node-p3" cx="685" cy="226" r="4.2" fill="#0284C7" />
-        <circle class="node-p1" cx="847" cy="226" r="4.5" fill="#059669" />
-        <circle class="node-p2" cx="766" cy="66" r="3.2" fill="#0B6E6E" />
-        <circle class="node-p3" cx="766" cy="278" r="3.2" fill="#0B6E6E" />
-        <circle cx="720" cy="196" r="3.2" fill="#0B6E6E" />
-        <circle cx="812" cy="148" r="3.2" fill="#0B6E6E" />
-        <circle cx="722" cy="148" r="2.8" fill="#0284C7" />
-        <circle cx="810" cy="196" r="2.8" fill="#0284C7" />
+      <g fill="none" stroke="#0B6E6E" stroke-opacity="0.25" stroke-width="1.25" stroke-linecap="round">
+        <path d="M 606 138 L 734 202" />
+        <path d="M 862 138 L 734 202" />
+        <path d="M 606 266 L 734 202" />
+        <path d="M 862 266 L 734 202" />
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path class="link-tx" pathLength="100" d="M 606 138 L 734 202" stroke="#0B6E6E" stroke-width="2.1" />
+        <path class="link-rx" pathLength="100" d="M 734 202 L 862 138" stroke="#059669" stroke-width="2.1" />
+        <path class="link-rx" pathLength="100" d="M 606 266 L 734 202" stroke="#0284C7" stroke-width="2.1" />
+        <path class="link-tx" pathLength="100" d="M 734 202 L 862 266" stroke="#0B6E6E" stroke-width="2.1" />
       </g>
 
-      <!-- Central Core Mesh Hub + Breathing Signal Waves -->
-      <circle cx="766" cy="172" r="30" fill="#EBF6F6" stroke="#0B6E6E" stroke-opacity="0.5" stroke-width="1.2" />
-      <g fill="none" stroke="#0B6E6E" stroke-width="1.35" stroke-linecap="round">
-        <path class="wave-in" d="M 730 164 a 13 13 0 0 0 0 16" />
-        <path class="wave-out" d="M 724 159 a 20 20 0 0 0 0 26" />
-        <path class="wave-in" d="M 802 164 a 13 13 0 0 1 0 16" />
-        <path class="wave-out" d="M 808 159 a 20 20 0 0 1 0 26" />
-      </g>
-      <g transform="translate(766, 172)" fill="none" stroke="#0B6E6E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
-        <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" stroke-opacity="0.92" />
-        <line x1="0" y1="-16" x2="0" y2="16" stroke-opacity="0.45" />
-        <line x1="14" y1="-8" x2="-14" y2="8" stroke-opacity="0.45" />
-        <line x1="-14" y1="-8" x2="14" y2="8" stroke-opacity="0.45" />
-        <circle cx="0" cy="-16" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="14" cy="-8" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="14" cy="8" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="0" cy="16" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="-14" cy="8" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="-14" cy="-8" r="2.4" fill="#FFFFFF" stroke="#0B6E6E" stroke-width="1.2" />
-        <circle cx="0" cy="0" r="3" fill="#0B6E6E" stroke="none" />
+      <!-- 4 Isometric Satellite Micro-Nodes -->
+      <g transform="translate(606, 138)">
+        <polygon points="0,-10 18,-1 0,8 -18,-1" fill="#E6F4F4" stroke="#0B6E6E" stroke-opacity="0.7" stroke-width="1" />
+        <polygon points="-18,-1 0,8 0,17 -18,8" fill="#B5DFDF" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <polygon points="18,-1 0,8 0,17 18,8" fill="#8CCACA" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <circle cx="0" cy="-1" r="2.3" fill="#0B6E6E" />
+        <text x="0" y="-20" text-anchor="middle" fill="#13343B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">ARSITEKTUR</text>
       </g>
 
-      <!-- 4 Universal Indonesian Domain Labels -->
-      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.7" text-anchor="middle">
-        <rect x="606" y="80" width="108" height="38" rx="7" fill="#FFFFFF" fill-opacity="0.94" stroke="#BBD1D8" stroke-width="1" />
-        <text x="660" y="96" fill="#13343B">ARSITEKTUR</text>
-        <text x="660" y="109" fill="#13343B">JARINGAN</text>
-
-        <rect x="822" y="80" width="108" height="38" rx="7" fill="#FFFFFF" fill-opacity="0.94" stroke="#BBD1D8" stroke-width="1" />
-        <text x="876" y="96" fill="#13343B">REKAYASA</text>
-        <text x="876" y="109" fill="#13343B">TRAFIK</text>
-
-        <rect x="606" y="226" width="108" height="38" rx="7" fill="#FFFFFF" fill-opacity="0.94" stroke="#BBD1D8" stroke-width="1" />
-        <text x="660" y="242" fill="#13343B">OTOMASI</text>
-        <text x="660" y="255" fill="#13343B">OPERASIONAL</text>
-
-        <rect x="814" y="226" width="116" height="38" rx="7" fill="#FFFFFF" fill-opacity="0.94" stroke="#BBD1D8" stroke-width="1" />
-        <text x="872" y="242" fill="#13343B">KETAHANAN</text>
-        <text x="872" y="255" fill="#13343B">INFRASTRUKTUR</text>
+      <g transform="translate(862, 138)">
+        <polygon points="0,-10 18,-1 0,8 -18,-1" fill="#E6F4F4" stroke="#0B6E6E" stroke-opacity="0.7" stroke-width="1" />
+        <polygon points="-18,-1 0,8 0,17 -18,8" fill="#B5DFDF" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <polygon points="18,-1 0,8 0,17 18,8" fill="#8CCACA" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <circle cx="0" cy="-1" r="2.3" fill="#059669" />
+        <text x="0" y="-20" text-anchor="middle" fill="#13343B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">REKAYASA TRAFIK</text>
       </g>
-    </g>
 
-    <!-- Left Personal Brand Column -->
-    <rect x="48" y="64" width="244" height="28" rx="14" fill="#E6F4F4" stroke="#B2DBDB" stroke-width="1" />
-    <circle class="status-ping" cx="64" cy="78" r="3.8" fill="none" stroke="#059669" />
-    <circle cx="64" cy="78" r="3.8" fill="#059669" />
-    <text x="76" y="82" fill="#0B5454" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">PT ARTERI NETWORK INDONESIA</text>
-    <text x="304" y="82" fill="#526573" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7">INDONESIA  ·  FOUNDER</text>
+      <g transform="translate(606, 266)">
+        <polygon points="0,-10 18,-1 0,8 -18,-1" fill="#E6F4F4" stroke="#0B6E6E" stroke-opacity="0.7" stroke-width="1" />
+        <polygon points="-18,-1 0,8 0,17 -18,8" fill="#B5DFDF" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <polygon points="18,-1 0,8 0,17 18,8" fill="#8CCACA" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <circle cx="0" cy="-1" r="2.3" fill="#0284C7" />
+        <text x="0" y="34" text-anchor="middle" fill="#13343B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">OTOMASI</text>
+      </g>
 
-    <!-- Main Name -->
-    <text x="48" y="142" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Muhammad Rifqi Maulana</text>
+      <g transform="translate(862, 266)">
+        <polygon points="0,-10 18,-1 0,8 -18,-1" fill="#E6F4F4" stroke="#0B6E6E" stroke-opacity="0.7" stroke-width="1" />
+        <polygon points="-18,-1 0,8 0,17 -18,8" fill="#B5DFDF" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <polygon points="18,-1 0,8 0,17 18,8" fill="#8CCACA" stroke="#0B6E6E" stroke-opacity="0.45" stroke-width="0.9" />
+        <circle cx="0" cy="-1" r="2.3" fill="#0B6E6E" />
+        <text x="0" y="34" text-anchor="middle" fill="#13343B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">INFRASTRUKTUR</text>
+      </g>
 
-    <!-- Role Line -->
-    <text x="48" y="174" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">MikroTik Network Engineer  ·  Founder</text>
+      <!-- Ground Pedestal Shadow Under Central Core -->
+      <ellipse cx="734" cy="214" rx="44" ry="22" fill="#0B6E6E" fill-opacity="0.12" />
 
-    <!-- Universal Bahasa Indonesia Positioning Line -->
-    <text x="48" y="208" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Merancang arsitektur jaringan universal, ketahanan infrastruktur,</text>
-    <text x="48" y="228" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">dan otomasi operasional untuk konektivitas yang stabil dan terukur.</text>
+      <!-- Elevated Isometric 4-Tone Core Router Prism -->
+      <g class="core-float">
+        <polygon points="694,174 734,194 734,224 694,204" fill="url(#cube-left-light)" stroke="#0B4344" stroke-opacity="0.45" stroke-width="1" />
+        <polygon points="774,174 734,194 734,224 774,204" fill="url(#cube-right-light)" stroke="#082F32" stroke-opacity="0.45" stroke-width="1" />
+        <polygon points="734,154 774,174 734,194 694,174" fill="url(#cube-top-light)" stroke="#CCFBF1" stroke-opacity="0.9" stroke-width="1.15" />
 
-    <!-- 4 Universal Pill Tags -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">
-      <rect x="48" y="256" width="120" height="28" rx="14" fill="#E6F4F4" stroke="#A6D4D4" stroke-width="1" />
-      <text x="108" y="274" fill="#0B6E6E">MikroTik RouterOS</text>
+        <polygon points="734,163 754,173 734,183 714,173" fill="#082E30" fill-opacity="0.78" stroke="#CCFBF1" stroke-opacity="0.85" stroke-width="1" />
+        <circle cx="734" cy="173" r="3.6" fill="#FFFFFF" />
 
-      <rect x="176" y="256" width="124" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="238" y="274" fill="#334155">Arsitektur Jaringan</text>
+        <circle cx="705" cy="193" r="1.6" fill="#34D399" />
+        <circle cx="713" cy="197" r="1.6" fill="#5EEAD4" />
+        <circle cx="721" cy="201" r="1.6" fill="#7DD3FC" />
 
-      <rect x="308" y="256" width="126" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="371" y="274" fill="#334155">Otomasi Operasional</text>
+        <line x1="744" y1="201" x2="764" y2="191" stroke="#99F6E4" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" />
+        <line x1="744" y1="208" x2="764" y2="198" stroke="#99F6E4" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
 
-      <rect x="442" y="256" width="142" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <text x="513" y="274" fill="#334155">Ketahanan Infrastruktur</text>
+        <ellipse class="halo-pulse" cx="734" cy="144" rx="28" ry="13" fill="none" stroke="#0B6E6E" stroke-width="1.2" />
+      </g>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="959" height="339" rx="16" fill="none" stroke="#D0D7DE" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="959" height="349" rx="16" fill="none" stroke="#D0D7DE" stroke-width="1" />
 </svg>

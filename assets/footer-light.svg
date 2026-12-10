@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="86" viewBox="0 0 960 86" role="img" aria-label="PT Arteri Network Indonesia, kolaborasi arsitektur jaringan dan otomasi infrastruktur oleh @rifqioffcl">
   <style>
-    .status-ping { animation: livePing 2.8s cubic-bezier(0.2, 0.7, 0.2, 1) infinite; }
+    .status-ping { animation: livePing 2.6s cubic-bezier(0.2, 0.7, 0.2, 1) infinite; }
     @keyframes livePing {
       0% { stroke-width: 0; stroke-opacity: 0.65; }
-      70% { stroke-width: 8; stroke-opacity: 0; }
+      72% { stroke-width: 8; stroke-opacity: 0; }
       100% { stroke-width: 8; stroke-opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -20,7 +20,7 @@
 
   <rect x="0.5" y="0.5" width="959" height="85" rx="12" fill="url(#ftr-bg-light)" stroke="#D0D7DE" stroke-width="1" />
 
-  <text x="28" y="36" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">PT Arteri Network Indonesia <tspan fill="#9CA3AF" font-weight="400"> · </tspan><tspan fill="#0B6E6E" font-weight="600">Indonesia</tspan></text>
+  <text x="28" y="36" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">PT Arteri Network Indonesia <tspan fill="#9CA3AF" font-weight="400"> · </tspan><tspan fill="#0B6E6E" font-weight="600">arterinet.com</tspan></text>
   <text x="28" y="58" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Terbuka untuk diskusi arsitektur jaringan, otomasi infrastruktur, dan kolaborasi teknis.</text>
 
   <rect x="790" y="25" width="142" height="36" rx="10" fill="#FFFFFF" stroke="#A6D4D4" stroke-width="1" />
