@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214" role="img" aria-label="Core engineering stack across networking, applications, data, and infrastructure">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214" role="img" aria-label="Core MikroTik networking and software engineering stack of Muhammad Rifqi Maulana">
   <defs>
     <linearGradient id="stk-bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" />
@@ -15,14 +15,14 @@
 
   <!-- COL 01 -->
   <g transform="translate(26, 0)">
-    <text x="0" y="38" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · NETWORKING</text>
+    <text x="0" y="38" fill="#0B6E6E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · MIKROTIK &amp; NET</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#DCE5EA" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1F2937">
-      <circle cx="4" cy="74" r="2.4" fill="#0B6E6E" /><text x="15" y="78">MikroTik RouterOS</text>
-      <circle cx="4" cy="101" r="2.4" fill="#0B6E6E" /><text x="15" y="105">Hotspot &amp; PPPoE</text>
-      <circle cx="4" cy="128" r="2.4" fill="#0B6E6E" /><text x="15" y="132">Captive Portals</text>
-      <circle cx="4" cy="155" r="2.4" fill="#0B6E6E" /><text x="15" y="159">WireGuard &amp; QoS</text>
-      <circle cx="4" cy="182" r="2.4" fill="#0B6E6E" /><text x="15" y="186">Linux Networking</text>
+      <circle cx="4" cy="74" r="2.4" fill="#0B6E6E" /><text x="15" y="78">RouterOS v6 &amp; v7</text>
+      <circle cx="4" cy="101" r="2.4" fill="#0B6E6E" /><text x="15" y="105">BGP / OSPF / PCC</text>
+      <circle cx="4" cy="128" r="2.4" fill="#0B6E6E" /><text x="15" y="132">Firewall &amp; Mangle</text>
+      <circle cx="4" cy="155" r="2.4" fill="#0B6E6E" /><text x="15" y="159">Queue Tree &amp; QoS</text>
+      <circle cx="4" cy="182" r="2.4" fill="#0B6E6E" /><text x="15" y="186">Hotspot / PPPoE / WG</text>
     </g>
   </g>
 
