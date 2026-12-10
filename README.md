@@ -12,18 +12,7 @@ Saya **Muhammad Rifqi Maulana**, **MikroTik Network Engineer** sekaligus Founder
 
 Mulai dari routing multi-WAN, peering BGP/OSPF, dan QoS berbasis firewall mangle hingga distribusi pelanggan (PPPoE & Hotspot), backbone WireGuard, serta provisioning lewat API, saya menggabungkan rekayasa jaringan dan perangkat lunak operasional agar infrastruktur tetap rapi, aman, dan mudah dirawat.
 
----
-
-### Prinsip Kerja
-
-| Prinsip | Fokus |
-| :--- | :--- |
-| **Performa Terukur** | Menjaga latensi dan jitter tetap stabil saat beban puncak lewat aturan mangle yang bersih, optimasi fast-path, serta manajemen bandwidth Queue Tree dan PCQ. |
-| **Topologi Tahan Gangguan** | Menghindari titik kegagalan tunggal melalui routing multi-WAN, pemeriksaan jalur rekursif (*recursive failover*), dan pemulihan otomatis saat link bermasalah. |
-| **Keamanan Berlapis** | Memperketat perimeter router dengan filter firewall terarah, pemisahan akses manajemen, tunnel WireGuard terenkripsi, dan pembatasan layanan terekspos. |
-| **Otomasi Operasional** | Mengganti perubahan manual yang rawan keliru dengan skrip RouterOS, integrasi API yang terstruktur, serta pencatatan log yang mudah diaudit. |
-
----
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
