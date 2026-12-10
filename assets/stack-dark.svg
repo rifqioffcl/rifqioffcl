@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214" role="img" aria-label="Core engineering stack across networking, applications, data, and infrastructure">
+  <defs>
+    <linearGradient id="stk-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E131A" />
+      <stop offset="100%" stop-color="#111A22" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="213" rx="14" fill="url(#stk-bg-dark)" stroke="#253443" stroke-width="1" />
+
+  <!-- Column Dividers -->
+  <line x1="230" y1="22" x2="230" y2="192" stroke="#1E2A36" stroke-width="1" />
+  <line x1="460" y1="22" x2="460" y2="192" stroke="#1E2A36" stroke-width="1" />
+  <line x1="690" y1="22" x2="690" y2="192" stroke="#1E2A36" stroke-width="1" />
+
+  <!-- COL 01 -->
+  <g transform="translate(26, 0)">
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 · NETWORKING</text>
+    <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">MikroTik RouterOS</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Hotspot &amp; PPPoE</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Captive Portals</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">WireGuard &amp; QoS</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Linux Networking</text>
+    </g>
+  </g>
+
+  <!-- COL 02 -->
+  <g transform="translate(256, 0)">
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 · APPLICATION</text>
+    <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">TypeScript / JS</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Next.js &amp; React</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Node.js &amp; APIs</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Tailwind CSS</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Python &amp; Kotlin</text>
+    </g>
+  </g>
+
+  <!-- COL 03 -->
+  <g transform="translate(486, 0)">
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · DATA &amp; EXT</text>
+    <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">PostgreSQL</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Drizzle ORM</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">WXT (Manifest V3)</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Playwright / Vitest</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">SQL Migrations</text>
+    </g>
+  </g>
+
+  <!-- COL 04 -->
+  <g transform="translate(716, 0)">
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · DELIVERY</text>
+    <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Docker Standalone</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Coolify Self-Host</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">GitHub Actions CI</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">pnpm Monorepos</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">App Hardening</text>
+    </g>
+  </g>
+</svg>

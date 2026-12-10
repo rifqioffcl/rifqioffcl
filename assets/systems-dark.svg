@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="336" viewBox="0 0 920 336" role="img" aria-label="Selected production systems built at PT Arteri Network Indonesia">
+  <defs>
+    <linearGradient id="sys-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E131A" />
+      <stop offset="100%" stop-color="#121B24" />
+    </linearGradient>
+    <linearGradient id="sys-bg-dark-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E141B" />
+      <stop offset="100%" stop-color="#0E2126" />
+    </linearGradient>
+  </defs>
+
+  <!-- CARD 01 -->
+  <g transform="translate(0.5, 0.5)">
+    <rect width="452" height="160" rx="12" fill="url(#sys-bg-dark-accent)" stroke="#253443" stroke-width="1" />
+    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01  //  ISP ENGINE</text>
+    <rect x="402" y="16" width="28" height="28" rx="7" fill="#10272B" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+    <g transform="translate(408, 22)" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="14" height="5" rx="1.2" />
+      <rect x="1" y="9" width="14" height="5" rx="1.2" />
+      <circle cx="4" cy="4.5" r="0.7" fill="#2DD4BF" stroke="none" />
+      <circle cx="4" cy="11.5" r="0.7" fill="#2DD4BF" stroke="none" />
+    </g>
+    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Hotspot &amp; PPPoE Billing Platform</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Multi-tenant MikroTik dashboard with direct TCP/TLS RouterOS API,</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">voucher batches, PPPoE isolir flows, and tenant lifecycle control.</text>
+    <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
+    <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Next.js 16  ·  PostgreSQL  ·  Drizzle ORM  ·  RouterOS API</text>
+  </g>
+
+  <!-- CARD 02 -->
+  <g transform="translate(467.5, 0.5)">
+    <rect width="452" height="160" rx="12" fill="url(#sys-bg-dark)" stroke="#253443" stroke-width="1" />
+    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02  //  CAPTIVE PORTAL</text>
+    <rect x="402" y="16" width="28" height="28" rx="7" fill="#10272B" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+    <g transform="translate(408, 22)" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 2.5 7.5 a 8 8 0 0 1 11 0" />
+      <path d="M 5 10 a 4.5 4.5 0 0 1 6 0" />
+      <circle cx="8" cy="12.8" r="0.9" fill="#2DD4BF" stroke="none" />
+      <path d="M 0.5 5 a 11 11 0 0 1 15 0" />
+    </g>
+    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Offline-First Hotspot Portal Suite</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">RouterOS v6/v7 captive portals engineered for zero-CDN execution,</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">CHAP login, sub-2 MB router flash budgets, and multi-tier add-ons.</text>
+    <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
+    <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS v6/v7  ·  CHAP Auth  ·  ES5 Core  ·  Offline-First</text>
+  </g>
+
+  <!-- CARD 03 -->
+  <g transform="translate(0.5, 175.5)">
+    <rect width="452" height="160" rx="12" fill="url(#sys-bg-dark)" stroke="#253443" stroke-width="1" />
+    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03  //  BROWSER TOOLING</text>
+    <rect x="402" y="16" width="28" height="28" rx="7" fill="#10272B" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+    <g transform="translate(408, 22)" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1.5" y="2" width="13" height="12" rx="2" />
+      <line x1="1.5" y1="6" x2="14.5" y2="6" />
+      <polyline points="5.5 9.2 4 10.7 5.5 12.2" />
+      <polyline points="10.5 9.2 12 10.7 10.5 12.2" />
+    </g>
+    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Network &amp; Workflow MV3 Extensions</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Cross-browser Manifest V3 extensions for MikroTik diagnostics,</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">configuration generators, and multi-marketplace operations.</text>
+    <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
+    <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">TypeScript  ·  WXT / MV3  ·  Chrome · Edge · Firefox</text>
+  </g>
+
+  <!-- CARD 04 -->
+  <g transform="translate(467.5, 175.5)">
+    <rect width="452" height="160" rx="12" fill="url(#sys-bg-dark-accent)" stroke="#253443" stroke-width="1" />
+    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04  //  INFRASTRUCTURE</text>
+    <rect x="402" y="16" width="28" height="28" rx="7" fill="#10272B" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+    <g transform="translate(408, 22)" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="8 1.5 14.5 5 14.5 11 8 14.5 1.5 11 1.5 5" />
+      <polyline points="1.5 5 8 8.5 14.5 5" />
+      <line x1="8" y1="8.5" x2="8" y2="14.5" />
+    </g>
+    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Self-Hosted Platform &amp; CI Delivery</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Containerized monorepo architecture built for VPS + Coolify with</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">WireGuard routing, automated migrations, and strict CI gates.</text>
+    <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
+    <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Docker  ·  Coolify  ·  WireGuard  ·  GitHub Actions</text>
+  </g>
+</svg>

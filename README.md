@@ -6,26 +6,49 @@
 
 <br />
 
-I build network automation, ISP billing platforms, captive portals, and web software at **PT Arteri Network Indonesia** (`ArteriNet`). My work sits between MikroTik RouterOS infrastructure and full-stack product engineering, focusing on tools that stay reliable on constrained routers and day-to-day field operations.
+### About
 
-### Focus Areas
+I lead product engineering and network systems at **PT Arteri Network Indonesia** (`ArteriNet`). My work sits at the intersection of ISP infrastructure and full-stack software: designing MikroTik RouterOS automation, billing platforms, captive portals, and operational tooling that run predictably on constrained hardware and live subscriber networks.
 
-| Area | Scope |
-| :--- | :--- |
-| **Network & ISP Systems** | MikroTik RouterOS API automation, Hotspot & PPPoE billing engines, offline-first captive portal templates, traffic routing, and QoS policy design. |
-| **Full-Stack Web Platforms** | Multi-tenant operational dashboards and internal web apps built with TypeScript, Next.js, React, Node.js, Drizzle ORM, and PostgreSQL. |
-| **Browser Extensions** | Manifest V3 extensions for Chrome, Edge, and Firefox covering network workflows and e-commerce productivity tooling. |
-| **Self-Hosted Infrastructure** | Containerized Linux deployments with Docker and Coolify, WireGuard tunneling, and automated CI verification pipelines. |
-
-### Core Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `TypeScript` `JavaScript` `SQL` `Python` `Kotlin` `HTML/CSS` |
-| **Web & API** | `Next.js` `React` `Node.js` `Tailwind CSS` `Drizzle ORM` `PostgreSQL` |
-| **Networking** | `MikroTik RouterOS` `Hotspot / PPPoE` `WireGuard` `Linux` |
-| **Tooling & Ops** | `Docker` `Coolify` `WXT (Manifest V3)` `GitHub Actions` `pnpm` |
+Most web teams treat networking as a black box, while many ISP setups rely on fragile scripts. I focus on closing that gap by building end-to-end systems where router protocols, multi-tenant web backends, and customer interfaces are engineered together.
 
 ---
 
-<sub>Production systems for PT Arteri Network Indonesia are maintained primarily in private repositories.</sub>
+### Selected Systems
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
+  <img alt="Selected systems built at PT Arteri Network Indonesia" src="./assets/systems-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Technical Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Core engineering stack across networking, applications, data, and delivery" src="./assets/stack-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Engineering Principles
+
+| Principle | Practice |
+| :--- | :--- |
+| **Offline-First & Field-Resilient** | Captive portals and operational tools must work reliably inside restricted pre-login networks and low-storage routers with zero external CDN dependencies. |
+| **Lean Architecture** | Prefer native platform capabilities, standard libraries, and clean modular boundaries over unnecessary packages and speculative abstractions. |
+| **Boundary Security** | Enforce strict input validation, encrypted credentials at rest, CHAP authentication, CSRF/CSP guards, and fail-closed production checks. |
+| **Verified Delivery** | Every change passes typechecking, linting, automated tests, and reproducible standalone builds before reaching production. |
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Muhammad Rifqi Maulana | PT Arteri Network Indonesia | @rifqioffcl" src="./assets/footer-dark.svg" width="100%" />
+</picture>
+
+<sub>Most production codebases for PT Arteri Network Indonesia are maintained in private repositories.</sub>
