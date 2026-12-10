@@ -6,22 +6,22 @@
 
 <br />
 
-### Profile
+### Profil
 
-I am **Muhammad Rifqi Maulana**, a **MikroTik Network Engineer** and Founder at **PT Arteri Network Indonesia**. My focus is designing stable ISP network architectures, tuning real-world packet performance, and building automation that keeps router operations predictable at scale.
+Saya **Muhammad Rifqi Maulana**, **MikroTik Network Engineer** sekaligus Founder di **PT Arteri Network Indonesia**. Fokus saya merancang arsitektur jaringan ISP yang stabil, menjaga performa paket di lapangan, dan membangun otomasi agar operasional router tetap terkendali saat skala jaringan berkembang.
 
-From multi-WAN routing, BGP/OSPF peering, and firewall mangle QoS to subscriber access (PPPoE & Hotspot), WireGuard backbones, and API-driven provisioning, I work across both network engineering and operational software so infrastructure stays clean, secure, and maintainable.
+Mulai dari routing multi-WAN, peering BGP/OSPF, dan QoS berbasis firewall mangle hingga distribusi pelanggan (PPPoE & Hotspot), backbone WireGuard, serta provisioning lewat API, saya menggabungkan rekayasa jaringan dan perangkat lunak operasional agar infrastruktur tetap rapi, aman, dan mudah dirawat.
 
 ---
 
-### Engineering Principles
+### Prinsip Kerja
 
-| Principle | Focus |
+| Prinsip | Fokus |
 | :--- | :--- |
-| **Deterministic Performance** | Keep latency and jitter predictable under peak subscriber load through clean mangle chains, fast-path awareness, and structured Queue Tree / PCQ shaping. |
-| **Resilient Topologies** | Eliminate single points of failure with multi-WAN routing, recursive health checks, and clean failover paths that recover automatically. |
-| **Defense-in-Depth Security** | Harden router perimeters with strict input/forward filter policies, segmented management access, encrypted WireGuard tunnels, and minimal exposed services. |
-| **Operational Automation** | Replace fragile manual router changes with repeatable RouterOS scripts, API workflows, and structured audit visibility. |
+| **Performa Terukur** | Menjaga latensi dan jitter tetap stabil saat beban puncak lewat aturan mangle yang bersih, optimasi fast-path, serta manajemen bandwidth Queue Tree dan PCQ. |
+| **Topologi Tahan Gangguan** | Menghindari titik kegagalan tunggal melalui routing multi-WAN, pemeriksaan jalur rekursif (*recursive failover*), dan pemulihan otomatis saat link bermasalah. |
+| **Keamanan Berlapis** | Memperketat perimeter router dengan filter firewall terarah, pemisahan akses manajemen, tunnel WireGuard terenkripsi, dan pembatasan layanan terekspos. |
+| **Otomasi Operasional** | Mengganti perubahan manual yang rawan keliru dengan skrip RouterOS, integrasi API yang terstruktur, serta pencatatan log yang mudah diaudit. |
 
 ---
 
