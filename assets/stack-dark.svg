@@ -33,7 +33,7 @@
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
       <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">TypeScript / JS</text>
       <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Next.js &amp; React</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Node.js &amp; APIs</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Node.js &amp; REST API</text>
       <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Tailwind CSS</text>
       <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Python &amp; Kotlin</text>
     </g>
@@ -41,27 +41,27 @@
 
   <!-- COL 03 -->
   <g transform="translate(486, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · DATA &amp; EXT</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 · DATA &amp; TOOLING</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
       <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">PostgreSQL</text>
       <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Drizzle ORM</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">WXT (Manifest V3)</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">Playwright / Vitest</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">RouterOS API / TLS</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">WXT (Manifest V3)</text>
       <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">SQL Migrations</text>
     </g>
   </g>
 
   <!-- COL 04 -->
   <g transform="translate(716, 0)">
-    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · DELIVERY</text>
+    <text x="0" y="38" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04 · INFRASTRUCTURE</text>
     <line x1="0" y1="50" x2="178" y2="50" stroke="#22303D" stroke-width="1" />
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D5E0EA">
-      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Docker Standalone</text>
-      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Coolify Self-Host</text>
-      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">GitHub Actions CI</text>
-      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">pnpm Monorepos</text>
-      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">App Hardening</text>
+      <circle cx="4" cy="74" r="2.4" fill="#2DD4BF" /><text x="15" y="78">Linux &amp; Networking</text>
+      <circle cx="4" cy="101" r="2.4" fill="#2DD4BF" /><text x="15" y="105">Docker Standalone</text>
+      <circle cx="4" cy="128" r="2.4" fill="#2DD4BF" /><text x="15" y="132">Coolify Self-Host</text>
+      <circle cx="4" cy="155" r="2.4" fill="#2DD4BF" /><text x="15" y="159">GitHub Actions CI</text>
+      <circle cx="4" cy="182" r="2.4" fill="#2DD4BF" /><text x="15" y="186">Security Hardening</text>
     </g>
   </g>
 </svg>

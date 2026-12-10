@@ -27,7 +27,7 @@
       <line x1="12.3" y1="11.9" x2="9.7" y2="9.5" />
     </g>
     <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">ISP Routing, QoS &amp; Traffic Control</text>
-    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Production RouterOS topologies: multi-WAN failover, PCC load</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Production RouterOS topologies: recursive failover, PCC load</text>
     <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">balancing, firewall mangle, Queue Tree QoS, and WireGuard VPN.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
     <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS v6/v7  ·  PCC / Failover  ·  Mangle &amp; QoS  ·  WireGuard</text>
@@ -63,8 +63,8 @@
       <path d="M 0.5 5 a 11 11 0 0 1 15 0" />
     </g>
     <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Offline-First Hotspot Portal Suite</text>
-    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Zero-CDN RouterOS login templates with CHAP auth, sub-2 MB flash</text>
-    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">budgets, and dedicated per-application add-on profile routing.</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Hardened RouterOS v6/v7 login portals with zero-CDN execution,</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">CHAP login, sub-2 MB flash budgets, and per-app add-on profiles.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
     <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">RouterOS Hotspot  ·  CHAP Auth  ·  ES5 Core  ·  Offline-First</text>
   </g>
@@ -72,7 +72,7 @@
   <!-- CARD 04 -->
   <g transform="translate(467.5, 175.5)">
     <rect width="452" height="160" rx="12" fill="url(#sys-bg-dark-accent)" stroke="#253443" stroke-width="1" />
-    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04  //  TOOLS &amp; INFRASTRUCTURE</text>
+    <text x="22" y="30" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">04  //  TOOLING &amp; DELIVERY</text>
     <rect x="402" y="16" width="28" height="28" rx="7" fill="#10272B" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
     <g transform="translate(408, 22)" fill="none" stroke="#2DD4BF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <rect x="1.5" y="2" width="13" height="12" rx="2" />
@@ -80,9 +80,9 @@
       <polyline points="5.5 9.2 4 10.7 5.5 12.2" />
       <polyline points="10.5 9.2 12 10.7 10.5 12.2" />
     </g>
-    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">MV3 Extensions &amp; Self-Hosted Stack</text>
-    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Browser extensions for MikroTik config &amp; operational workflows,</text>
-    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">shipped on Linux VPS with Docker, Coolify, and automated CI.</text>
+    <text x="22" y="57" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Network Tooling &amp; Self-Hosted Ops</text>
+    <text x="22" y="80" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Cross-browser MV3 RouterOS utilities, config generators, and</text>
+    <text x="22" y="98" fill="#99AAB9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">containerized VPS + Coolify deployments with CI verification.</text>
     <line x1="22" y1="117" x2="430" y2="117" stroke="#212E3B" stroke-width="1" />
     <text x="22" y="139" fill="#7FB5B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">TypeScript  ·  WXT / MV3  ·  Docker &amp; Coolify  ·  GitHub Actions</text>
   </g>

@@ -1,27 +1,35 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Muhammad Rifqi Maulana | MikroTik Network Engineer & Founder" src="./assets/header-dark.svg" width="100%" />
+  <img alt="Muhammad Rifqi Maulana | MikroTik Network Engineer & Systems Architect" src="./assets/header-dark.svg" width="100%" />
 </picture>
 
 <br />
 
-### About Me
+### Profile
 
-I am **Muhammad Rifqi Maulana**, a hands-on **MikroTik Network Engineer** and founder at **PT Arteri Network Indonesia** (`ArteriNet`).
+I am **Muhammad Rifqi Maulana**, a **MikroTik Network Engineer** and Founder at **PT Arteri Network Indonesia** (`ArteriNet`). I design production ISP network topologies and build the software platforms that operate them.
 
-Most of my work lives between two worlds that rarely speak cleanly to each other: live MikroTik RouterOS networks in the field (multi-WAN routing, PCC load balancing, firewall mangle, Queue Tree QoS, PPPoE, and Hotspot distribution) and writing the software that keeps those networks predictable at scale.
-
-Whenever a repetitive network operation slows the team down, I prefer engineering a dedicated tool for it instead of clicking through the same router menus a hundred times. That habit is what led me to build multi-tenant billing engines, offline-first captive portals, RouterOS configuration tooling, and cross-browser extensions from the ground up.
+By combining packet-level RouterOS engineering (multi-WAN routing, PCC load balancing, firewall mangle, Queue Tree QoS, PPPoE, and Hotspot) with full-stack software development, I deliver end-to-end operational systems where network performance, security, and maintainability are engineered together.
 
 ---
 
-### What I Engineer
+### Architecture & Performance
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+  <img alt="End-to-end ISP network architecture and performance engineering standards" src="./assets/architecture-dark.svg" width="100%" />
+</picture>
+
+---
+
+### Engineering Scope
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
-  <img alt="MikroTik network engineering and software systems by Muhammad Rifqi Maulana" src="./assets/systems-dark.svg" width="100%" />
+  <img alt="Selected MikroTik network engineering and software systems by Muhammad Rifqi Maulana" src="./assets/systems-dark.svg" width="100%" />
 </picture>
 
 ---
@@ -36,14 +44,14 @@ Whenever a repetitive network operation slows the team down, I prefer engineerin
 
 ---
 
-### How I Work
+### Engineering Standards
 
-| Principle | In Practice |
+| Standard | Discipline |
 | :--- | :--- |
-| **Packet-Level Clarity First** | Good ISP software starts from understanding the actual router path: routing marks, mangle chains, address-lists, NAT traversal, and session states. |
-| **Field-Resilient & Offline-First** | Captive portals and operational utilities are engineered for restricted pre-login networks and low-storage MikroTik flash with zero external CDN dependencies. |
-| **Lean Over Complex** | Prefer standard libraries, native RouterOS primitives, and clean modular boundaries over bloated packages and speculative abstractions. |
-| **Verify Before Shipping** | Credentials stay encrypted at rest, inputs are validated at every boundary, and builds pass automated typechecks, linting, and tests before release. |
+| **Network Performance** | Keep latency and jitter predictable under peak subscriber load through clean mangle chains, fast-path awareness, and deterministic Queue Tree prioritization. |
+| **Field Resilience** | Engineer captive portals and router workflows for zero-CDN pre-login networks, tight router flash limits, and automatic failover recovery. |
+| **Boundary Security** | Enforce CHAP authentication, RouterOS API-TLS, encrypted credentials at rest, strict input validation, and fail-closed production checks. |
+| **Lean Architecture** | Prefer native RouterOS primitives, standard libraries, clear modular boundaries, and automated CI verification over unnecessary complexity. |
 
 ---
 
@@ -52,5 +60,3 @@ Whenever a repetitive network operation slows the team down, I prefer engineerin
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
   <img alt="Muhammad Rifqi Maulana | MikroTik Network Engineer & Founder | @rifqioffcl" src="./assets/footer-dark.svg" width="100%" />
 </picture>
-
-<sub>Most production configurations and codebases for PT Arteri Network Indonesia are maintained in private repositories.</sub>
