@@ -14,36 +14,6 @@ From multi-WAN routing, BGP/OSPF peering, and firewall mangle QoS to subscriber 
 
 ---
 
-### Network Architecture & Performance
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-  <img alt="ISP network architecture from uplink to subscriber access and performance discipline" src="./assets/architecture-dark.svg" width="100%" />
-</picture>
-
----
-
-### Core Engineering Domains
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
-  <img alt="Core MikroTik network engineering domains of Muhammad Rifqi Maulana" src="./assets/systems-dark.svg" width="100%" />
-</picture>
-
----
-
-### Technical Capabilities
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img alt="Technical capabilities across routing, QoS, security, and network automation" src="./assets/stack-dark.svg" width="100%" />
-</picture>
-
----
-
 ### Engineering Principles
 
 | Principle | Focus |
